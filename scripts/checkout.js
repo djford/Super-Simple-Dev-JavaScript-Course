@@ -15,8 +15,6 @@ cart.forEach((cartItem) => {
     }
   });
 
-  console.log(matchingProduct);
-
   cartSummaryHTML += `<div class="cart-item-container js-cart-item-container-${
     matchingProduct.id
   }">
